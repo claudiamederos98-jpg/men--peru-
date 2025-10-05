@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Menú QR: Ruta Gastronómica del Perú</title>
+<style>
+  body {
+    font-family: "Georgia", serif;
+    background: #f5deb3 url('https://upload.wikimedia.org/wikipedia/commons/4/4e/Andean_textile_pattern.png') repeat;
+    color: #4b0000;
+    margin: 0;
+    padding: 20px;
+  }
+  .header {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(255, 248, 220, 0.85);
+    border: 5px solid #aa0000;
+    border-radius: 15px;
+    box-shadow: 2px 2px 8px #8b4000;
+  }
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 0;
+    font-weight: bold;
+  }
+  h2 {
+    font-size: 1.8em;
+    margin-top: 1em;
+    border-bottom: 3px solid #aa0000;
+    padding-bottom: 5px;
+  }
+  p.subtitle {
+    font-size: 1.2em;
+    font-style: italic;
+    margin-top: 0;
+    color: #800000;
+  }
+  .map {
+    text-align: center;
+    margin: 25px 0;
+  }
+  .map img {
+    max-width: 90%;
+    border: 4px solid #aa0000;
+    border-radius: 15px;
+  }
+  .section {
+    background-color: rgba(255, 248, 220, 0.9);
+    border: 3px solid #b20000;
+    border-radius: 10px;
+    margin: 15px 0;
+    padding: 15px;
+    box-shadow: 1px 1px 10px #aa0000;
+  }
+  .notes {
+    font-style: italic;
+    background-color: #ffe4b5;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-left: 5px solid #aa0000;
+  }
+  .region {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .region img {
+    width: 180px;
+    height: auto;
+    margin-right: 20px;
+    border-radius: 12px;
+    box-shadow: 2px 2px 6px #883333;
+  }
+  .region ul {
+    list-style-type: square;
+    font-size: 1.1em;
+    flex-grow: 1;
+  }
+  .footer {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5em;
+    color: #aa0000;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: rgba(255, 248, 220, 0.85);
+    border-radius: 12px;
+    border: 3px solid #aa0000;
+    box-shadow: 3px 3px 12px #770000;
+  }
+  ul {
+    padding-left: 20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Ruta Gastronómica del Perú</h1>
+  <p class="subtitle">Un viaje de sabor por la Costa, Sierra y Selva.</p>
+</div>
+
+<div class="map">
+  <img src="https://cdn.pixabay.com/photo/2016/04/14/22/16/peru-1326223_960_720.png" alt="Mapa del Perú ilustrado Costa Sierra Selva" />
+</div>
+
+<!-- Costa -->
+<div class="section">
+  <h2>Costa 🌊</h2>
+  <div class="notes">“Donde el mar Pacífico y la corriente de Humboldt crean los sabores más frescos del continente.”</div>
+  <div class="region">
+    <img src="https://images.unsplash.com/photo-1573555510561-515635f4c4d3?ixlib=rb-4.0.4&auto=format&fit=crop&w=600&q=80" alt="Ceviche limeño" />
+    <ul>
+      <li><b>Ceviche limeño</b></li>
+      <li><b>Lomo saltado</b></li>
+      <li><b>Papa a la huancaína</b></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Sierra -->
+<div class="section">
+  <h2>Sierra 🏔️</h2>
+  <div class="notes">“En los Andes se cultivan los sabores ancestrales de la papa, el maíz y la quinua.”</div>
+  <div class="region">
+    <img src="https://images.unsplash.com/photo-1608710646246-7c1378620f4e?ixlib=rb-4.0.4&auto=format&fit=crop&w=600&q=80" alt="Rocoto relleno" />
+    <ul>
+      <li><b>Rocoto relleno arequipeño</b></li>
+      <li><b>Pachamanca tradicional</b></li>
+      <li><b>Chupe de quinua</b></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Selva -->
+<div class="section">
+  <h2>Selva 🌿</h2>
+  <div class="notes">“En la Amazonía peruana la naturaleza inspira una cocina exótica, colorida y llena de energía.”</div>
+  <div class="region">
+    <img src="https://images.unsplash.com/photo-1603878887264-7314f0b1c68f?ixlib=rb-4.0.4&auto=format&fit=crop&w=600&q=80" alt="Juane de gallina" />
+    <ul>
+      <li><b>Juane de gallina</b></li>
+      <li><b>Tacacho con cecina</b></li>
+      <li><b>Ensalada de chonta</b></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Postres y bebidas -->
+<div class="section">
+  <h2>Postres y Bebidas 🍰</h2>
+  <ul>
+    <li>Suspiro limeño</li>
+    <li>Mazamorra morada</li>
+    <li>Arroz con leche</li>
+    <li>Chicha morada</li>
+    <li>Emoliente andino</li>
+    <li>Pisco sour</li>
+  </ul>
+</div>
+
+<div class="footer">
+  <p>“El Perú se saborea con los cinco sentidos.”</p>
+</div>
+
+</body>
+</html>
